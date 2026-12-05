@@ -3,7 +3,7 @@
 #Sebastian Gallego
 
 # DOWNLOADING DBCAN DATABASE
-# Step 1. Download dbcan files, 7.4 Gb
+# Step 1. Download dbcan(v5.2.9) files, 7.4 Gb
 run_dbcan database --db_dir ./dbcan_db --aws_s3
 
 # Successful output should look like this..
