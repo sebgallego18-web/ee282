@@ -17,14 +17,22 @@ homework_4
 ## PART 2: Plots for sequence partitions
 
 1. Sequence length distribution
-**ANS:*. ![Sequence Length Distribution - Short Sequences](images/seq_ld_short.png)
-**ANS:*. ![Sequence Length Distribution - Long Sequences](images/seq_ld_long.png)
+**ANS:*.
+![Sequence Length Distribution - Short Sequences](images/seq_ld_short.png)
+**ANS:*.
+![Sequence Length Distribution - Long Sequences](images/seq_ld_long.png)
+
 2. Sequence GC% distribution
-**ANS:*. ![GC Distribution - Short Sequences](images/gc_dis_short.png)
-**ANS:*. ![GC Distribution - Long Sequences](images/gc_dis_long.png)
+**ANS:*.
+![GC Distribution - Short Sequences](images/gc_dis_short.png)
+**ANS:*.
+![GC Distribution - Long Sequences](images/gc_dis_long.png)
+
 3. Cumulative sequence size sorted from largest to smallest sequences
-**ANS:*. ![CDF - Short Sequences](images/short_cdf_2.png)
-**ANS:*. ![CDF - Long Sequences](images/long_cdf_2.png)
+**ANS:*.
+![CDF - Short Sequences](images/short_cdf_2.png)
+**ANS:*.
+![CDF - Long Sequences](images/long_cdf_2.png)
 
 
 ## PART 3: Genome assembly, assessment, and completness. 
