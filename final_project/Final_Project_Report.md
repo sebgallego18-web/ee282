@@ -17,8 +17,10 @@ To identify candidate PCWDEs, I manually verified the known activities of each C
 ### Results 
 Isoform filtering reduced the 22,047-34,173 proteins per species to 9,996-14,488 genes. dbCAN annotation, retaining CAZymes supported by at least two of the three tools, identified 202-348 CAZymes per species. These CAZymes fell into 37 distinct parent GH, CE, and PL families. Filtering to candidate PCWDE families (GH1, GH2, GH5, GH9, GH16, GH31, GH35, CE4, PL1, and PL4) left 10-15 candidate PCWDE genes in bees and 15-20 in wasps, with the exception of _B. kinseyi_, which had 48 (Figure 1). GH2 and GH35 were similar across all species, GH1 was higher in wasps, and GH5, PL1 and PL4 occurred only in _B. kinseyi_ (Figure 1). Seven of the ten candidate families were present in every species except _A. cerasifolii__ (six; no GH9) and _B. kinseyi_ (all ten). After normalizing by gene count, bees had 0.93-1.32 candidate PCWDEs per 1,000 genes and wasps had 1.38-3.31 (Figure 2). Normalized PCWDE abundance differed significantly between bees and wasps (Wilcoxon rank-sum test, W=0, p=0.0079). The difference remained significant after excluding _B. kinseyi_ (W=0, p=0.016).
 
+Figure 1.
 ![Figure 1. Candidate PCWDE family counts per species.](figures/pcwde_heatmap.png)
 
+Figure 2.
 ![Figure 2. Candidate PCWDE proteins per 1,000 genes in bees and wasps. ](figures/pcwde_normalized_labeled.png)
 
 ## Discussion 
