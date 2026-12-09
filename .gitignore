@@ -1,5 +1,7 @@
 #database dir
 dbcan_db/
+dbcan_out/
+iso_filt/
 
 #files
 *.gz
